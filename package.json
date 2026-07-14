@@ -1,0 +1,19 @@
+{
+  "name": "ferrekusi-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/backend",
+    "apps/pos",
+    "apps/portal"
+  ],
+  "scripts": {
+    "test": "npm run test --workspaces --if-present",
+    "dev:backend": "npm run dev -w apps/backend",
+    "dev:pos": "npm run dev -w apps/pos",
+    "dev:portal": "npm run dev -w apps/portal"
+  },
+  "dependencies": {
+    "pg": "^8.22.0"
+  }
+}
