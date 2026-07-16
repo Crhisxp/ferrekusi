@@ -223,8 +223,10 @@ npm test
 
 # 4. Asegurar cobertura mínima aprobada
 npm run test:coverage -w apps/backend
-```
 
+# 5. Abra un index mas detallado
+npm run test:coverage -w apps/backend && xdg-open apps/backend/coverage/index.html
+```
 ---
 
 ## 11. Manejo de errores y troubleshooting
